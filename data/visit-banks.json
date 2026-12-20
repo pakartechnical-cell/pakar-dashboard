@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "baseline_is_weekly_performance": false,
+  "baseline_may_overlap": true,
+  "banks": [
+    {
+      "bank_id": "BNK-01",
+      "bank_name": "اعتیاد",
+      "total_organizations": 200,
+      "baseline_visited": 130,
+      "crm_keyword": "اعتیاد/",
+      "bank_status": "فعال",
+      "responsible_expert": "خانم آشتیانی",
+      "notes": null
+    },
+    {
+      "bank_id": "BNK-02",
+      "bank_name": "شبکه ملی حامیان ایتام",
+      "total_organizations": 71,
+      "baseline_visited": 44,
+      "crm_keyword": "ایتام/",
+      "bank_status": "متوقف‌شده",
+      "responsible_expert": "خانم آشتیانی",
+      "notes": null
+    },
+    {
+      "bank_id": "BNK-03",
+      "bank_name": "تشکل‌های وزارت بهداشت",
+      "total_organizations": 2571,
+      "baseline_visited": 0,
+      "crm_keyword": "بهداشت/",
+      "bank_status": "شروع‌نشده",
+      "responsible_expert": null,
+      "notes": "تماس با ۱۰۰۰ مجموعه از مجموع ۲۵۷۱ مجموعه به رعد الغدیر برون‌سپاری شده است؛ این عدد به کل اضافه نمی‌شود."
+    },
+    {
+      "bank_id": "BNK-04",
+      "bank_name": "گروه‌های جهادی",
+      "total_organizations": 7060,
+      "baseline_visited": 394,
+      "crm_keyword": "جهادی/",
+      "bank_status": "متوقف‌شده",
+      "responsible_expert": null,
+      "notes": null
+    },
+    {
+      "bank_id": "BNK-05",
+      "bank_name": "خیر ایران ـ تهران",
+      "total_organizations": 2272,
+      "baseline_visited": 750,
+      "crm_keyword": "خیرایران/",
+      "bank_status": "فعال",
+      "responsible_expert": "خانم قربانی",
+      "notes": "اطلاعات از سایت خیر ایران دریافت شده و صرفاً شامل مجموعه‌های تهران است."
+    },
+    {
+      "bank_id": "BNK-06",
+      "bank_name": "سازمان‌های مردم‌نهاد (NGO)",
+      "total_organizations": 2881,
+      "baseline_visited": 0,
+      "crm_keyword": "ngo/",
+      "bank_status": "نیازمند اصلاح بانک",
+      "responsible_expert": null,
+      "notes": "به دلیل شماره تماس اشتباه، فرآیند ویزیت هنوز آغاز نشده است."
+    }
+  ]
+}
