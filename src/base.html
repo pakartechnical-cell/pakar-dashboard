@@ -1,0 +1,64 @@
+<!doctype html><html lang="fa" dir="rtl"><meta charset=utf-8><meta name="viewport" content="width=device-width, initial-scale=1"><title>پاکار | گزارش عملکرد</title>
+<style>
+/*font*/*{box-sizing:border-box}
+:root{--ink:#111625;--green:#00c586;--line:#e4e9ec;--muted:#697488;--rail:224px}
+body{margin:0;color:var(--ink);font:16px/1.65 v,Tahoma;background:#f4f6f8}
+button,input,select{font:inherit;color:inherit;max-width:100%;border:1px solid var(--line);border-radius:11px;background:white;padding:8px 14px}
+button,summary,select{cursor:pointer}button{background:var(--green);font-weight:700;border:none;padding:10px 18px;display:inline-flex;align-items:center;justify-content:center;gap:9px}
+button:hover{filter:brightness(.96)}:focus-visible{outline:3px solid #00b15f;outline-offset:2px}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+aside{background:#111625;position:fixed;inset:0 0 0 auto;width:var(--rail);padding:24px 16px;display:flex;flex-direction:column;overflow:auto}
+.brand{color:white;display:flex;align-items:center;gap:12px;padding:0 15px 26px;border-bottom:1px solid #ffffff1a}
+.brand strong{font-size:33px;line-height:1;font-weight:800}.brand span{display:block;color:#a6b0c2;font-size:13px;margin-top:3px}
+.mark{width:40px;height:40px;display:flex;align-items:end;gap:4px;transform:skew(-12deg);direction:ltr}
+.mark i{background:var(--green);width:10px;height:60%;border-radius:4px}.mark i:nth-child(2){height:100%}.mark i:last-child{height:80%}
+nav{display:grid;gap:7px;margin-top:30px}
+nav button{background:none;color:#c5cddd;justify-content:start;padding:13px 15px;font-weight:400;gap:13px}
+nav button:hover{background:#ffffff0b}nav .on,nav .on:hover{background:#00c58620;color:#46e7ae;font-weight:700}
+nav .on:after{content:'';margin-inline-start:auto;width:6px;height:6px;border-radius:50%;background:#00c586}
+aside footer{margin-top:auto;padding:30px 12px 6px}
+#folder{background:none;color:#e3e7ed;border:1px solid #ffffff30;font-size:14px;width:100%}
+#state{display:block;color:#b8c5d5;text-align:center;margin:15px 0 0;overflow-wrap:anywhere}#state:before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:#ff8340;margin-left:7px}
+main{margin-right:var(--rail);padding:0 clamp(20px,3.8vw,72px) 36px}
+header,section{max-width:1280px;margin:auto}
+header,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{padding:24px 0;border-bottom:1px solid #dee4e9;justify-content:space-between}
+h1,h2{margin:0;font-size:28px;font-weight:800}h2{font-size:21px}
+.row{margin:21px 0;align-items:end}.row:first-child:before{content:'بازهٔ گزارش';margin-left:auto;font-weight:bold;align-self:center}
+label{display:flex;gap:10px;align-items:center;color:#566175;font-size:14px}
+input[dir=ltr]{width:137px;text-align:center;color:#111625;font-weight:bold;font-size:16px}
+select{font-size:15px}
+article,figure,details,.empty{background:white;border:1px solid var(--line);border-radius:19px;overflow:auto;margin:0;box-shadow:0 3px 8px #11162503}
+.grid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(285px,1fr);align-items:start;gap:20px}
+.grid article{grid-column:1;grid-row:1}.grid figure{grid-column:2;grid-row:1}
+table{width:100%;border-collapse:collapse;white-space:nowrap}th,td{text-align:center;padding:10px 16px;border-bottom:1px solid #eef1f3}
+th{color:#546076;font-size:14px;background:#fafbfc;padding-block:15px}
+td:first-child,th:first-child{text-align:right;padding-right:24px}
+td:not(:first-child){font-size:17px;font-weight:bold}
+.team td:last-child,.team th:last-child{background:#edfbf6;color:#007a55}
+.team tr:first-child td{font-weight:800}tr:last-child td{border:0}tbody tr:hover td{background:#f5fbf9}
+.team tr:nth-child(7) td:first-child:before,.team tr:nth-child(8) td:first-child:before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;background:#00b15f;margin-left:7px}
+.team tr:nth-child(8) td:first-child:before{background:#ff8340}
+figure{padding:23px}figcaption{font-size:18px;font-weight:800;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.bars>div{margin:23px 0 8px}.bars span{display:flex;justify-content:space-between;align-items:center}.bars b{font-size:19px}
+.bars i,.bars em{display:block;height:10px;border-radius:5px;background:#edf1f3}.bars i{margin-top:9px}.bars em{background:#00c586}.bars>div:first-child em{background:#008e65}
+.ring{margin:26px auto;width:172px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center}
+.ring div{background:white;border-radius:50%;width:78%;aspect-ratio:1;display:grid;place-content:center;text-align:center;color:#58657a;font-size:13px}
+.ring strong{font-size:36px;font-weight:800;line-height:1.1;color:#111625}
+.key{display:flex;align-items:center;gap:8px;margin:16px 0;font-size:15px}.key b{margin-right:auto;font-size:18px}.key i{width:10px;height:10px;border-radius:4px}
+p,small{color:var(--muted)}p{font-size:14px;margin:16px 2px}
+.empty{text-align:center;padding:68px 22px}.empty svg{width:146px;height:114px;margin-bottom:16px}.empty p{font-size:16px;margin:10px auto 0;max-width:420px}
+details{margin-top:14px;padding:14px 20px}summary{font-size:18px;font-weight:bold;padding:7px 0}summary small{font-weight:400;margin:0 18px}summary b{float:left;font-size:14px;padding:4px 12px;border-radius:30px;background:#f2f4f7;color:#526174}summary .active{color:#007954;background:#e1faef}details button{margin:12px 0}
+dialog{border:none;width:min(515px,94%);border-radius:22px;padding:28px;color:inherit}dialog::backdrop{background:#10162777;backdrop-filter:blur(4px)}
+#close{background:#f3f5f7;float:left;width:32px;height:32px;font-size:22px}
+form label{display:grid;gap:5px;margin:14px 0;font-size:15px}form input{width:100%;min-width:0}input[type=checkbox]{accent-color:#00b15f;width:auto;margin:0 14px 0 5px}
+input[type=file]{background:#f4fcf9;border:1px dashed #00b15f;padding:17px}form button{margin-top:18px;width:100%}#error{color:#a34820}
+@media(max-width:1150px){:root{--rail:196px}aside{padding-inline:10px}nav button{padding-inline:10px}main{padding-inline:20px}.grid{gap:12px}th,td{padding-inline:9px}figure{padding:18px}}
+@media(max-width:970px){aside{position:static;width:auto;padding:15px;display:grid;grid-template-columns:1fr auto}.brand{border:0;padding:0}.brand strong{font-size:25px}.mark{height:32px}.brand span{display:none}aside footer{grid-row:1;grid-column:2;display:flex;align-items:center;gap:9px;padding:0}#folder{width:auto;padding:6px 9px}#state{margin:0;font-size:12px}main{margin:0}nav{grid-column:1/-1;grid-template-columns:repeat(3,1fr);margin:14px 0 0;gap:3px}nav button{justify-content:center;padding:9px 2px;font-size:14px}nav .on:after{display:none}}
+@media(max-width:780px){.grid{display:flex;flex-direction:column}.grid>*{width:100%}.bars{display:grid;grid-template-columns:repeat(auto-fit,minmax(98px,1fr));gap:15px}.bars>div{margin:0}.bars span{font-size:13px}.bars b{font-size:15px}figcaption{margin-bottom:13px;padding-bottom:10px;font-size:16px}.row:first-child:before{display:none}.row{margin:14px 0;gap:8px}header{padding:17px 0}h1{font-size:21px}#update{padding:9px;font-size:14px}main{padding-inline:12px}nav button svg{display:none}td:first-child,th:first-child{padding-right:10px}td,th{font-size:13px;padding:9px 6px}td:not(:first-child){font-size:15px}summary small{display:block;margin:4px 0}.ring{width:128px;float:left;margin:1px 5px 0 0}.key{font-size:13px}.empty{padding:38px 16px}label{gap:5px}input[dir=ltr]{width:111px;padding:8px}#update svg{display:none}}
+@media(max-width:420px){nav button{font-size:12px}#state{max-width:78px}h1{font-size:18px}.ring{width:100px}.ring strong{font-size:25px}.ring div{font-size:10px}.key{margin:10px 0}.brand{gap:5px}.mark{width:30px}}
+@media(min-width:971px){nav button{padding-inline:10px;font-size:15px;gap:9px;white-space:nowrap}.grid:has(.bars){align-items:stretch}.bars{display:flex;flex-direction:column;justify-content:space-around;height:calc(100% - 50px)}.bars>div{margin:0}}@media(max-width:780px){.bars{display:flex;flex-direction:column;gap:8px}.bars>div{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:center}.bars i{margin:0}} .brand{padding:0 0 20px;flex-direction:column;gap:6px}.official{background:white;border-radius:14px;width:144px;aspect-ratio:1.75;overflow:hidden;display:grid;place-items:center;position:relative}.official img{width:112%;max-width:none;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)}.brand span{font-size:15px;color:#dfe7ef}nav{margin-top:20px}@media(max-width:970px){.brand{padding:0;align-items:start}.official{width:88px;border-radius:9px}nav{margin-top:12px}} .bank-summary{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;font-weight:400;font-size:13px;margin:12px 0 8px;clear:both}.bank-summary strong{display:block;color:#111625;font-size:18px;font-weight:800}.bank-progress{width:100%;height:8px;background:#e8eef0;border-radius:20px;overflow:hidden;margin:5px 0 8px}.bank-progress i{height:100%;display:block;background:#00c586;border-radius:20px}.bank-meta{display:flex;flex-wrap:wrap;gap:12px;color:#526174;font-size:13px}.visit-bank .bank-warn{background:#fff0e4;color:#9e4b14}.visit-bank .bank-stop{background:#fceceb;color:#a54436}.weekly-bank{margin:8px 0;padding:8px 12px}.weekly-bank summary{font-size:14px}.form-note{font-size:12px;line-height:1.9;color:#526174}@media(max-width:500px){.bank-summary{grid-template-columns:repeat(2,1fr)}.bank-summary strong{font-size:16px}}.bank-overview{padding:14px 20px;margin-top:14px!important}.bank-overview small{color:#526174;font-size:12px}.bank-overview-progress{display:flex;align-items:center;gap:12px}.bank-overview-progress .bank-progress{flex:1}</style>
+<aside><div class="brand"><div class="official"><img src="data:image/webp;base64,LOGODATA" alt="پاکار"></div><span>گزارش عملکرد</span></div><nav></nav><footer><button id="folder"><svg viewBox="0 0 24 24"><path d="M3 19V5Q3 4 5 4H10L13 7H20Q21 7 21 9V19Q21 20 20 20H4Z M3 10H21"/></svg>پوشهٔ مشترک</button><small id="state">ذخیره محلی</small></footer></aside>
+<main><header><h1></h1><button id="update"><svg viewBox="0 0 24 24"><path d="M12 16V3M7 8L12 3L17 8M3 15V20H21V15"/></svg>به‌روزرسانی هفتگی</button></header><section></section></main>
+<dialog><button id="close" aria-label="بستن">×</button><form></form><div id="error" role="status"></div></dialog>
+<script>CODEDATA</script></html>
